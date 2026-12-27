@@ -1,0 +1,1 @@
+• Choose a preferred player: when no app is playing, the remote wakes it up instead of whichever app last played audio, such as a voice note

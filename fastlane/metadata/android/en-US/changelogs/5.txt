@@ -1,0 +1,2 @@
+• The accessibility explanation now appears when you first open the app
+• If the accessibility service is turned on without agreeing first, it switches itself off and asks

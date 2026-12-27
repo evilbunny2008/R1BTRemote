@@ -1,0 +1,2 @@
+• Preferred player options translated into all 71 languages
+• Updated Gradle and libraries

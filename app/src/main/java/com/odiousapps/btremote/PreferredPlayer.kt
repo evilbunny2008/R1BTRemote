@@ -85,7 +85,8 @@ data class PreferredPlayer(
             val pm = context.packageManager
             val receivers = pm.queryBroadcastReceivers(Intent(Intent.ACTION_MEDIA_BUTTON), 0)
                 .associate { it.activityInfo.packageName to ComponentName(it.activityInfo.packageName, it.activityInfo.name) }
-            val services = SERVICE_ACTIONS.flatMap { pm.queryIntentServices(Intent(it), 0) }
+            val services = SERVICE_ACTIONS.asSequence()
+                .flatMap { pm.queryIntentServices(Intent(it), 0) }
                 .map { it.serviceInfo }
                 .filter { it.exported }
                 .distinctBy { it.packageName }

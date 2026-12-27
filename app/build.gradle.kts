@@ -13,8 +13,8 @@ android {
         applicationId = "com.odiousapps.btremote"
         minSdk = 34
         targetSdk = 37
-        versionCode = 8
-        versionName = "0.0.8"
+        versionCode = 9
+        versionName = "0.0.9"
     }
 
     buildTypes {
